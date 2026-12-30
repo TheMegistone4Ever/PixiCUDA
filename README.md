@@ -10,7 +10,7 @@
    1. [System Requirements](#21-system-requirements)
    2. [Software Requirements](#22-software-requirements)
 3. [Running the Program](#3-running-the-program)
-   1. [The main page of the PixiCUDA](#31-the-main-page-of-the-pixicuda)
+   1. [The main page of PixiCUDA](#31-the-main-page-of-pixicuda)
 	  1. [An example of CPU usage](#311-an-example-of-cpu-usage)
 	  2. [An example of GPU (CUDA) usage with 64 threads per block](#312-an-example-of-gpu-cuda-usage-with-64-threads-per-block)
 	  3. [Graph of acceleration of the parallel algorithm](#313-graph-of-acceleration-of-the-parallel-algorithm)
@@ -26,26 +26,26 @@ To deploy the motion blur filter application, follow these steps:
 - Install CUDA Toolkit 12.2 or later from the [official NVIDIA website](https://developer.nvidia.com/cuda-downloads).
 - Install the latest version of [CMake](https://cmake.org/download/).
 - Install the latest version of [Visual Studio](https://visualstudio.microsoft.com/).										
-- Build the OpenCV library from source with CUDA 12.2 or later support for Visual Studio you have installed. The 
+- Build the OpenCV library from source with CUDA 12.2 or later support for the Visual Studio version you have installed. The 
   instructions for building OpenCV with CUDA support can be
   found [here](https://docs.opencv.org/master/d6/d15/tutorial_building_tegra_cuda.html).
-- Create a new `CUDA 12.2 (or or later) Runtime` project in Visual Studio or another C++ environment and clone the
+- Create a new `CUDA 12.2 (or later) Runtime` project in Visual Studio or another C++ environment and clone the
   PixiCUDA repository:
 
   `git clone https://github.com/TheMegistone4Ever/PixiCUDA.git`
 
 - Open the project in Visual Studio.
-- Edit path to images in [main.cpp](PixiCUDA/src/main.cpp) file.
+- Edit the path to the images in the [main.cpp](PixiCUDA/src/main.cpp) file.
 - Build the project in Visual Studio into an executable (.exe) file.
 - Run the application.														
-- Select needed parameters. Application will create a new image with motion blur effect.
+- Select the needed parameters. The application will create a new image with a motion blur effect.
 - Enjoy the result!
 
 ## 1.2 Purpose of Development
 
-The development aims to provide users with a simple and fast way to apply motion blur effect to images using CUDA
+The development aims to provide users with a simple and fast way to apply a motion blur effect to images using CUDA
 acceleration. The application is designed to be user-friendly and easy to use. The application is intended for users
-who want to apply motion blur effect to images with CUDA acceleration. It also providef usual CPU version of motion
+who want to apply a motion blur effect to images with CUDA acceleration. It also provides the usual CPU version of the motion
 blur filter for time comparison.
 
 ## 2 Preparing to Work with the Software
@@ -81,24 +81,24 @@ blur filter for time comparison.
 - C++ compiler: [Visual Studio](https://visualstudio.microsoft.com) 2019 or later;
 - [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) 12.2 or later;
 - [CMake](https://cmake.org/download/) 3.21 or later;
-- [OpenCV](https://opencv.org/releases/) 4.5 or later.
+- [OpenCV](https://opencv.org/releases/) 4.5 or later;
 - [Git](https://git-scm.com/downloads) 2.33 or later.
 
-- **Recommended Software Configuration:**
+**Recommended Software Configuration:**
 - Operating system: [Windows 11](https://www.microsoft.com/en-us/windows/windows-11) or later;
 - C++ compiler: [Visual Studio](https://visualstudio.microsoft.com) 2022 or later;
 - [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) 12.2 or later;
 - [CMake](https://cmake.org/download/) 3.28 or later;
-- [OpenCV](https://opencv.org/releases/) 4.9 or later.
+- [OpenCV](https://opencv.org/releases/) 4.9 or later;
 - [Git](https://git-scm.com/downloads) 2.43 or later.
 
 ## 3 Running the Program
 
-Launch the motion blur filter application PixiCUDA by running the PixiCUDA.exe file, located in the `PixiCUDA.zip` in
+Launch the motion blur filter application PixiCUDA by running the PixiCUDA.exe file, located in `PixiCUDA.zip` in the
 release, and you will be presented with the main window of the application. You can also select the needed image and
-paste it in the `images` folder in the project directory. Rename it to `to_launch.png` and run the application.
+paste it into the `images` folder in the project directory. Rename it to `to_launch.png` and run the application.
 
-### 3.1 The main page of the PixiCUDA
+### 3.1 The main page of PixiCUDA
 
 #### 3.1.1 An example of CPU usage
 
